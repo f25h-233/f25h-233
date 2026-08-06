@@ -38,6 +38,15 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=f25h-233&layout=compact&theme=radical&hide_border=true" alt="top languages">
 </p>
 
+```console
+       O    .   o    .    O
+    .    o    .   o    .
+   O   .  o   .
+    .  O   .
+       ><(((*>
+  ~  ~  ~  ~  ~  ~  ~  ~
+```
+
 <p align="center">
   <sub><code>$ echo $STATUS</code> → swimming freely · commit or it didn't happen</sub>
 </p>
