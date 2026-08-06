@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/f25h-233/f25h-233/main/header.svg" alt="f25h-233" width="100%">
+  <img src="https://raw.githubusercontent.com/f25h-233/f25h-233/main/header.svg" alt="f1sh" width="100%">
 </p>
 
 <p align="center">
@@ -7,27 +7,29 @@
   <img src="https://img.shields.io/badge/dependencies-zero-brightgreen" alt="zero deps">
   <img src="https://img.shields.io/badge/OS-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey" alt="OS">
   <img src="https://img.shields.io/badge/License-GPL--3.0-blue" alt="license">
-  <img src="https://img.shields.io/badge/status-building%20small%20things-ff69b4" alt="status">
+  <img src="https://img.shields.io/badge/status-swimming%20freely-38bdae" alt="status">
 </p>
 
 ```console
-$ cat ~/skills.txt
-  python           ████████████████████  pure-stdlib discipline, zero deps
-  claude code      ██████████████████    terminal-speed codegen, human taste
-  tauri / win32    ████████████          glassy desktop toys that survive
-  bash / scraping  ██████████            resilient glue, careful with backoff
+┌─[f1sh@github]─[~]
+└─$ whoami
+> yeah_im_fish — 接若空游无所依。
+> 项目和我一样自由，不是么。
 
-$ ls ~/projects
-  TardigradeMail    time-capsule email — never-give-up delivery 🐻
-  glassmon          glassy always-on-top system monitor widget
-  live2dpet         live2d desktop pet, raised by Claude Code
-  todo-tauri        minimal cross-platform todo, Tauri 2
-  claude_toolkit    zero-cost model sub-agents + resilient scraping
+┌─[f1sh@github]─[~]
+└─$ ls ~/projects
+  TardigradeMail    时光信 🐻  never-give-up delivery, pure stdlib
+  glassmon          玻璃态常驻监控小部件 (Windows)
+  live2dpet         claude code 养大的 live2d 桌宠
+  todo-tauri        Tauri 2 跨平台待办
+  claude_toolkit    零费用模型 sub-agent + 抗反爬抓取
 
-$ cat ~/philosophy
-  - 100% stdlib beats "just pip install it"
-  - a letter to the future must arrive, no matter what
-  - build tools you would actually use tomorrow
+┌─[f1sh@github]─[~]
+└─$ cat ~/philosophy
+  100% stdlib beats "just pip install it"
+  a letter to the future must arrive, no matter what
+  build tools you would actually use tomorrow
+  潭中鱼可百许头，皆若空游无所依。——柳宗元《小石潭记》
 ```
 
 <p align="center">
@@ -37,5 +39,5 @@ $ cat ~/philosophy
 </p>
 
 <p align="center">
-  <sub><code>$ echo $STATUS</code> → hacking on small things · commit or it didn't happen</sub>
+  <sub><code>$ echo $STATUS</code> → swimming freely · commit or it didn't happen</sub>
 </p>

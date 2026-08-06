@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,monospace">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" font-family="'JetBrains Mono','Cascadia Code','Fira Code',Consolas,'Microsoft YaHei','PingFang SC',monospace">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
@@ -10,9 +10,9 @@
   <circle cx="155" cy="62" r="8" fill="#ff5f56"/>
   <circle cx="185" cy="62" r="8" fill="#ffbd2e"/>
   <circle cx="215" cy="62" r="8" fill="#27c93f"/>
-  <text x="245" y="68" fill="#8b949e" font-size="17">f25h-233@github: ~</text>
+  <text x="245" y="68" fill="#8b949e" font-size="17">f1sh@github: ~</text>
   <text x="150" y="122" fill="#7ee787" font-size="22">$ whoami</text>
-  <text x="150" y="158" fill="#58a6ff" font-size="22">f25h-233 — builds small tools that refuse to die.</text>
-  <text x="150" y="194" fill="#7ee787" font-size="22">$ echo $MOTTO</text>
-  <text x="150" y="230" fill="#f0f6fc" font-size="22">"Works on my machine — and yours, eventually."</text>
+  <text x="150" y="158" fill="#58a6ff" font-size="22">yeah_im_fish — 接若空游无所依。</text>
+  <text x="150" y="194" fill="#7ee787" font-size="22">$ echo $PHILOSOPHY</text>
+  <text x="150" y="230" fill="#f0f6fc" font-size="22">"项目和我一样自由，不是么。"</text>
 </svg>
