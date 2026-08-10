@@ -14,7 +14,7 @@
 ┌─[f1sh@github]─[~]
 └─$ whoami
 > yeah_im_fish — 皆若空游无所依。
-> 项目和我一样自由，不是么。
+> 项目和我一样自由，不是么？
 
 ┌─[f1sh@github]─[~]
 └─$ ls ~/projects
