@@ -14,11 +14,13 @@
 
 ┌─[f1sh@github]─[~]
 └─$ ls ~/projects
-  TardigradeMail    时光信 🐻  never-give-up delivery, pure stdlib
-  glassmon          玻璃态常驻监控小部件 (Windows)
-  live2dpet         claude code 养大的 live2d 桌宠
-  todo-tauri        Tauri 2 跨平台待办
-  claude_toolkit    零费用模型 sub-agent + 抗反爬抓取
+  Hypernova-Infinite-Engine     Starsector 0.98a 贴图预取 mod + java agent
+  vigil                         守夜人 · 你睡觉时它盯着 QQ 群，天亮交一页日报
+  dsh-cli-switch                本地 AI CLI 当模型后端，一键热切换
+  sdd-skill                     先写计划再动手的 Claude Code 开发流程
+  live2dpet                     被 claude code 养大的 live2d 桌宠
+  starsector-community-history  远行星号中文社区十五年纪录
+  TardigradeMail                时光信 🐻  写给未来的自己，一定会送到
 
 ┌─[f1sh@github]─[~]
 └─$ cat ~/philosophy
