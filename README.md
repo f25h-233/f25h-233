@@ -16,7 +16,7 @@
 └─$ ls ~/projects
   Hypernova-Infinite-Engine     Starsector 0.98a 贴图预取 mod + java agent
   vigil                         守夜人 · 你睡觉时它盯着 QQ 群，天亮交一页日报
-  dsh-cli-switch                本地 AI CLI 当模型后端，一键热切换
+  give-thinking-back            给中转站把被吞掉的思考还回来
   sdd-skill                     先写计划再动手的 Claude Code 开发流程
   live2dpet                     被 claude code 养大的 live2d 桌宠
   starsector-community-history  远行星号中文社区十五年纪录
